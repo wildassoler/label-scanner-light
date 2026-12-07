@@ -9,9 +9,9 @@ plugins {
 
 group = "com.thelightphone"
 
-ext["compileSdk"] = 37
+ext["compileSdk"] = 36
 ext["minSdk"] = 34
-ext["targetSdk"] = 37
+ext["targetSdk"] = 36
 ext["jvmTarget"] = "17"
 ext["lintVersion"] = "31.12.3"
 
